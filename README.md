@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
 ```python
 class Parthiban:
@@ -20,7 +20,7 @@ class Parthiban:
         self.degree      = "B.E. CSE (AI & ML) @ Chennai Institute of Technology"
         self.cgpa        = 7.76
         self.github      = "github.com/Parthi2007"
-        self.linkedin    = "linkedin.com/in/parthiban-saravanan"
+        self.linkedin    = "linkedin.com/in/parthiban-saravanan-b8b28732a"
         self.email       = "parthibans.aiml2024@citchennai.net"
 
         self.stack = [
@@ -200,7 +200,7 @@ print(me.motto())
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Parthi2007&color=70a5fd&style=flat-square&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/Parthi2007?style=flat-square&color=70a5fd&logo=github)](https://github.com/Parthi2007)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/parthiban-saravanan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parthiban-saravanan-b8b28732a/)
 
 *"Build things that matter. Break things that don't. 🚀"*
 
